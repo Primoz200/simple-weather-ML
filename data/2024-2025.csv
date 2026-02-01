@@ -1,0 +1,732 @@
+station id, station name, valid,povp. dnevna T [°C],oblačnost [%],povp. rel. vla. [%],povp. tlak [hPa],količina padavin [mm],dež,padavine
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-01,3.8,80,90,968,15.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-02,2.9,93,95,967,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-03,7.2,100,89,962,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-04,3.5,13,84,962,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-05,4.6,93,90,964,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-06,6.1,100,97,957,19.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-07,3.8,100,96,958,22.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-08,-1.1,100,85,971,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-09,-2.3,93,71,982,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-10,-4.2,20,80,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-11,-4.8,0,82,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-12,-2.7,67,82,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-13,-3.2,3,82,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-14,0.1,93,87,965,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-15,2,90,86,956,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-16,-0.9,40,80,966,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-17,2.5,97,94,958,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-18,7.8,93,88,951,14,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-19,-3.7,73,94,969,21.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-20,-10.7,20,89,984,25.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-21,-10.2,60,87,988,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-22,-6.7,93,89,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-23,-6,17,87,983,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-24,-2.2,60,92,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-25,-0.2,40,92,979,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-26,-0.7,37,87,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-27,-1.1,20,83,986,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-28,-3.9,3,81,991,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-29,-4.7,0,81,991,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-30,-4.5,7,85,990,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-01-31,-3,67,83,987,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-01,-2,57,84,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-02,-0.7,53,82,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-03,-1.1,70,93,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-04,1,33,82,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-05,2.9,50,83,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-06,4.8,90,85,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-07,5.9,90,80,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-08,7.6,83,79,963,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-09,8.7,100,94,957,2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-10,8.6,100,94,952,9.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-11,8.1,100,94,949,12.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-12,7,93,89,960,6.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-13,3.8,50,82,973,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-14,1.8,7,78,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-15,3.1,70,81,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-16,4.1,10,78,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-17,5.9,70,79,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-18,6.3,83,83,985,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-19,4,67,85,978,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-20,5.9,80,81,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-21,4.2,57,76,978,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-22,6.2,97,88,965,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-23,8,100,91,956,6.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-24,6.3,90,86,963,24.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-25,5.6,70,85,965,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-26,4.2,70,97,962,1.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-27,6.7,97,94,968,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-28,8.6,93,90,973,6.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-02-29,7.4,93,91,971,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-01,8,100,95,963,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-02,8.8,83,86,965,6.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-03,8.7,90,82,964,4.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-04,8.5,90,83,963,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-05,8.3,73,80,967,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-06,6.4,97,96,971,7.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-07,4.9,87,83,972,1.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-08,3.5,100,91,972,8.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-09,4.7,100,94,967,1.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-10,6.8,100,95,961,6.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-11,7.4,97,90,960,23.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-12,8.6,77,69,966,2.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-13,5.6,20,73,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-14,7.5,37,75,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-15,9.1,70,79,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-16,8.4,77,83,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-17,9,73,80,975,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-18,10,97,79,970,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-19,4.9,73,87,975,1.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-20,7.2,37,78,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-21,9.4,80,82,975,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-22,10.3,60,77,974,15.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-23,7.6,70,78,964,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-24,5.1,73,79,964,13.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-25,4.7,40,66,963,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-26,7.3,83,72,959,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-27,9.4,100,91,951,0.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-28,7.3,97,92,957,8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-29,11.9,93,86,968,29.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-30,12.1,30,72,965,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-03-31,12.5,93,87,964,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-01,12.2,97,76,960,1.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-02,9.2,63,78,968,8.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-03,8.1,70,82,970,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-04,11.5,43,71,973,0.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-05,12,60,74,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-06,14.2,27,73,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-07,15.6,27,71,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-08,17.8,70,64,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-09,15.8,77,67,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-10,11,77,72,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-11,11.8,47,73,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-12,14.4,10,73,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-13,15.8,20,67,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-14,17.4,33,61,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-15,17.5,63,58,966,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-16,4.7,97,90,961,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-17,4.3,90,90,961,16.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-18,4,73,94,966,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-19,6.4,67,69,968,8.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-20,6.3,60,68,966,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-21,5.2,37,71,969,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-22,5.9,87,68,971,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-23,3.4,100,94,966,6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-24,5.4,100,88,962,19.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-25,5.2,93,88,965,11,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-26,7,60,78,967,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-27,10.7,53,75,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-28,13,73,71,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-29,15.7,20,66,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-04-30,17.8,7,56,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-01,14.9,77,76,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-02,11.5,83,89,964,2.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-03,10.6,100,95,966,11.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-04,13.7,37,77,970,7.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-05,14.2,37,73,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-06,15.4,83,67,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-07,12.3,83,88,969,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-08,13.6,93,89,973,22.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-09,15.9,47,59,976,5.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-10,15.6,30,57,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-11,16.6,57,59,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-12,17,57,64,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-13,14.7,77,80,971,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-14,13.1,87,87,969,3.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-15,15,80,76,968,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-16,14.6,93,88,965,5.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-17,13.5,63,81,966,34,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-18,15.4,37,71,969,3.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-19,17.3,23,67,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-20,17.6,60,71,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-21,15.3,100,94,962,2.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-22,14.8,80,86,968,25.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-23,13.3,67,88,972,2.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-24,14.6,20,77,973,9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-25,15.1,67,75,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-26,14.9,60,80,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-27,17.8,63,73,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-28,14.6,83,90,971,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-29,16.4,63,78,970,6.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-30,15.8,77,83,963,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-05-31,12.6,90,95,962,24.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-01,14,97,83,968,35.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-02,16.9,73,74,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-03,16.2,93,88,968,12.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-04,16.3,83,89,970,10.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-05,18.1,30,75,971,3.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-06,21.5,30,66,973,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-07,21.8,33,63,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-08,22.5,73,68,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-09,22.6,73,68,964,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-10,19,97,87,961,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-11,14.3,100,93,968,45.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-12,12.3,100,92,972,11,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-13,11.9,70,90,972,3.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-14,14.7,67,78,972,0.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-15,18.6,27,60,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-16,18.2,57,71,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-17,20.7,13,62,972,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-18,21.8,23,61,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-19,23.9,47,61,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-20,23,73,75,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-21,23.1,83,79,971,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-22,23.4,33,66,966,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-23,22.3,83,56,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-24,20.9,90,68,972,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-25,18.9,80,88,971,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-26,17.9,80,94,968,9.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-27,20.7,63,80,968,18.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-28,23,20,70,972,1.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-29,24.5,50,67,973,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-06-30,24.2,43,63,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-01,17.8,80,88,968,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-02,19.4,70,69,966,20.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-03,18.2,73,66,965,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-04,17.5,60,77,968,2.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-05,19.7,30,68,971,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-06,21.1,40,66,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-07,20.3,60,82,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-08,23.6,33,76,972,1.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-09,25,17,73,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-10,25.7,47,70,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-11,25.8,27,68,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-12,24.7,47,72,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-13,22.3,47,82,967,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-14,23.6,50,64,968,2.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-15,23.2,10,63,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-16,24.4,20,64,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-17,25.6,80,61,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-18,24.8,30,61,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-19,23.8,73,69,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-20,19.6,90,95,968,58.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-21,22.5,27,82,966,9.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-22,22.2,70,79,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-23,21.1,67,81,973,0.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-24,20.6,53,79,971,4.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-25,20.3,40,69,970,2.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-26,22.7,17,70,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-27,24.1,7,72,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-28,23.5,47,73,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-29,20.8,33,77,977,10.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-30,21.7,20,72,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-07-31,23.1,7,70,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-01,21.3,73,88,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-02,20.9,47,80,966,11.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-03,19.9,50,78,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-04,19.7,53,82,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-05,22.4,83,71,969,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-06,21.2,50,68,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-07,22.2,53,71,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-08,21.5,67,80,972,0.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-09,22.1,60,79,974,11.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-10,23.5,7,72,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-11,25,7,68,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-12,25.5,13,69,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-13,25.4,17,65,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-14,23.3,27,63,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-15,23.6,23,70,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-16,25,40,62,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-17,22.4,30,74,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-18,19.9,47,91,964,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-19,21.4,87,87,966,14.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-20,22.3,53,83,968,21.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-21,21.4,37,78,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-22,19.8,77,75,971,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-23,22.2,7,74,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-24,23,10,73,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-25,25,17,64,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-26,22,60,76,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-27,20.4,47,86,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-28,22,10,77,975,4.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-29,22.1,13,76,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-30,23.1,17,74,974,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-08-31,22.8,7,69,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-01,22.4,43,69,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-02,21.1,47,74,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-03,21.4,23,72,972,1.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-04,21.2,17,70,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-05,20.2,73,74,968,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-06,18.1,77,88,970,12.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-07,19.9,50,77,972,0.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-08,19.7,70,83,968,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-09,16,80,94,961,35.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-10,16.2,43,80,966,17.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-11,16.8,53,79,965,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-12,10.3,100,93,963,11.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-13,10.4,97,68,963,76.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-14,11.3,97,62,967,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-15,14.8,73,40,969,4.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-16,11.9,87,67,967,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-17,11,60,83,976,4.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-18,13.8,50,82,976,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-19,16.7,87,68,974,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-20,15.2,63,76,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-21,14.3,20,77,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-22,13.8,37,76,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-23,16.2,37,77,969,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-24,15.2,87,89,966,16.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-25,14.7,77,86,970,11,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-26,16.7,97,88,965,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-27,20.2,90,79,963,0.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-28,11.3,83,95,970,1.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-29,9.8,50,78,980,8.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-09-30,8.9,33,78,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-01,12.3,80,83,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-02,12.8,100,95,963,6.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-03,8.9,100,94,965,43.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-04,9,97,94,966,32.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-05,10.2,100,90,969,2.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-06,9,53,88,968,8.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-07,11.6,53,83,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-08,15,100,90,966,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-09,16.1,87,82,962,10.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-10,13.7,97,91,959,0.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-11,13,63,81,969,27.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-12,10.5,80,83,975,2.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-13,10.9,80,87,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-14,9,63,91,976,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-15,13.5,53,80,977,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-16,11.5,97,85,980,0.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-17,11.3,100,94,979,2.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-18,11.5,100,96,976,1.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-19,12.1,100,95,977,10,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-20,11.2,53,87,983,0.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-21,10,37,92,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-22,13.1,50,86,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-23,13.3,97,95,986,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-24,12,100,95,985,20.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-25,13,100,91,980,1.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-26,12.9,73,91,978,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-27,13,27,85,978,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-28,13,83,89,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-29,11.6,17,85,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-30,10.4,37,86,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-10-31,9.6,60,83,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-01,8.8,47,87,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-02,8.3,57,86,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-03,6.7,80,87,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-04,3.6,37,92,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-05,3.7,50,84,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-06,2,77,95,986,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-07,3,100,98,986,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-08,2.7,100,98,985,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-09,2.3,100,97,983,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-10,1.7,100,94,982,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-11,3.3,97,86,982,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-12,3.1,100,76,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-13,2.1,100,79,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-14,2,100,86,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-15,0.2,20,82,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-16,1,20,80,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-17,1.1,17,82,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-18,3.7,87,84,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-19,7.3,97,88,963,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-20,5.2,87,90,953,6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-21,0.4,97,93,957,14.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-22,-1.2,73,96,958,24.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-23,-3.2,13,89,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-24,-0.4,53,84,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-25,4.1,80,85,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-26,6.7,93,92,976,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-27,6.9,100,96,979,11.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-28,6.9,87,90,976,8.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-29,3,60,94,981,1.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-11-30,1.5,7,78,984,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-01,1.6,77,90,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-02,0.7,10,84,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-03,1.7,100,87,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-04,3.6,100,93,977,0.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-05,0.2,33,83,980,0.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-06,-1,67,91,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-07,-0.1,53,88,966,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-08,2.1,97,86,960,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-09,2.2,90,87,968,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-10,2,87,92,976,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-11,2,90,93,979,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-12,2,100,86,984,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-13,1.1,100,85,985,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-14,-0.2,67,91,974,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-15,-2,100,97,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-16,0.7,57,88,986,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-17,0.4,23,86,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-18,1.3,47,87,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-19,4.5,97,94,966,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-20,4.4,87,75,967,21.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-21,-1.1,10,80,976,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-22,-0.4,93,89,962,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-23,1.7,83,67,959,12.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-24,6.4,67,34,971,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-25,-0.9,17,74,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-26,-2.4,3,78,989,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-27,-3.1,7,78,988,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-28,-2.1,20,80,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-29,-1.6,0,83,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-30,-1.5,3,85,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2024-12-31,-1.9,30,86,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-01,-0.3,33,82,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-02,4.1,97,88,973,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-03,0.5,80,92,971,7.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-04,-3.5,100,97,976,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-05,1.3,97,91,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-06,6.2,97,94,965,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-07,7,97,96,963,0.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-08,5.9,87,90,967,9.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-09,8.1,97,98,963,4.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-10,0,63,91,970,20,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-11,-3.1,97,97,974,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-12,-2.9,57,90,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-13,-1.9,20,69,989,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-14,-3.2,37,78,988,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-15,-0.5,80,79,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-16,0.5,97,88,990,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-17,-0.1,100,88,992,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-18,-1.8,40,83,988,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-19,-1.8,100,93,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-20,-1.1,100,90,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-21,-0.8,100,94,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-22,3.8,93,87,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-23,5.5,100,97,966,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-24,3.7,90,91,974,9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-25,6.3,77,85,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-26,8.7,87,91,969,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-27,8,100,90,968,1.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-28,7.1,87,94,959,7.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-29,6.4,63,88,969,22.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-30,2.5,97,99,974,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-01-31,4.2,87,89,980,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-01,3.9,80,89,983,4.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-02,3.4,87,82,977,0.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-03,0.5,90,84,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-04,-0.4,7,81,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-05,-0.2,7,78,988,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-06,1,53,81,989,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-07,0,83,79,986,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-08,0,27,84,984,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-09,3.9,100,89,983,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-10,3.7,100,90,981,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-11,3.2,100,78,980,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-12,2.5,100,94,976,0.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-13,6.1,93,87,971,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-14,0.7,100,96,970,19.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-15,-1,97,77,976,5.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-16,-1.3,100,72,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-17,-1.9,93,69,977,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-18,-1.7,90,76,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-19,-3.1,17,67,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-20,-2.8,13,71,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-21,-1.2,20,73,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-22,2.1,43,76,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-23,5.9,63,79,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-24,5.2,93,93,981,0.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-25,7.4,93,90,973,0.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-26,6.8,100,97,970,1.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-27,5.7,100,93,972,21.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-02-28,3,83,92,976,0.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-01,2.3,60,85,980,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-02,1.3,37,80,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-03,1.6,3,75,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-04,2.6,13,73,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-05,4.2,10,71,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-06,5.4,7,65,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-07,5.1,7,61,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-08,6,30,66,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-09,9.6,40,58,966,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-10,7.6,77,87,962,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-11,8.7,87,82,960,7.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-12,9.2,97,93,956,7.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-13,7.2,97,90,953,33.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-14,6.3,100,95,958,14.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-15,5.7,100,94,965,49,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-16,6.6,97,91,968,11,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-17,2.7,97,88,974,1.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-18,0.5,7,60,984,1.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-19,1.1,0,70,985,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-20,4.1,0,66,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-21,7.1,77,65,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-22,8.3,100,87,970,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-23,9.9,77,91,965,7.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-24,10,30,76,967,15.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-25,9.2,83,84,972,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-26,8.8,87,89,970,17.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-27,11.4,83,62,966,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-28,8.7,97,84,965,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-29,7.8,100,93,962,3.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-30,10.1,60,81,967,2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-03-31,9,70,58,969,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-01,9,87,65,971,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-02,11.4,73,63,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-03,12.7,27,61,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-04,9.5,23,66,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-05,11.4,30,65,964,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-06,5.6,33,44,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-07,4.1,20,54,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-08,6.8,50,56,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-09,8.5,67,63,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-10,9.7,67,59,975,0.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-11,11,37,62,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-12,12.1,47,61,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-13,11.6,93,70,970,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-14,12.4,93,81,969,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-15,13.8,100,92,964,15.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-16,16.2,83,75,968,11.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-17,13.3,87,86,965,0.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-18,9.9,80,87,968,15.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-19,12.7,70,70,969,5.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-20,13.8,47,66,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-21,14.7,57,70,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-22,15,57,70,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-23,14,63,85,969,4.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-24,14.3,77,82,966,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-25,10.2,100,84,968,11.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-26,11.3,93,91,972,11.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-27,12.6,40,74,978,0.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-28,13.2,3,74,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-29,14.5,20,73,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-04-30,15.3,10,70,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-01,16.5,13,65,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-02,19.6,3,57,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-03,19.3,77,60,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-04,17.7,60,62,964,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-05,11,100,93,963,4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-06,10.1,100,93,967,32.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-07,10.6,100,83,969,3.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-08,10.3,100,87,968,9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-09,11.1,93,70,973,2.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-10,12.3,50,68,974,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-11,15.3,33,61,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-12,12.3,77,75,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-13,14.2,63,66,972,0.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-14,14.5,33,67,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-15,12.7,83,88,965,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-16,10.4,73,76,968,1.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-17,11.1,60,73,969,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-18,11.7,37,80,970,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-19,15.7,17,68,971,1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-20,16.1,80,76,971,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-21,16.3,90,79,967,0.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-22,15,90,86,964,1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-23,9.8,100,90,970,28.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-24,11.2,80,80,972,0.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-25,13.8,53,67,972,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-26,14.6,53,76,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-27,14,83,89,975,3.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-28,15.9,77,71,973,0.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-29,16.5,73,61,974,1.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-30,17.5,47,70,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-05-31,20.5,10,68,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-01,22.2,33,60,973,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-02,21.6,77,64,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-03,19.9,67,68,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-04,22,33,60,973,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-05,19.1,40,68,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-06,21,43,65,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-07,21.9,33,65,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-08,20.7,67,62,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-09,15,63,88,979,11.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-10,18,27,72,975,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-11,20.7,20,64,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-12,20,7,61,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-13,22.6,10,62,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-14,22.1,3,62,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-15,24,37,61,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-16,20.8,77,75,975,0.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-17,19.8,60,59,978,0.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-18,21.6,13,63,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-19,24.5,20,61,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-20,22.5,63,57,977,0.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-21,20.7,23,50,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-22,22.2,10,57,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-23,23.9,50,58,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-24,25.6,13,59,971,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-25,26.3,10,61,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-26,27.4,10,61,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-27,22.9,47,75,976,6.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-28,24.6,13,68,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-29,25.9,13,58,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-06-30,26.8,53,58,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-01,22.7,40,57,974,0.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-02,24.2,20,55,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-03,28,23,42,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-04,23.7,33,63,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-05,21.4,47,76,974,7.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-06,23.5,63,67,966,0.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-07,19.6,90,86,961,36.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-08,15.3,90,82,963,29.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-09,18.7,43,50,971,13.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-10,20,50,48,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-11,15.7,53,75,972,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-12,17.2,63,78,970,4.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-13,20.8,70,71,972,0.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-14,22.7,33,62,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-15,23.7,47,58,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-16,18,80,85,971,4.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-17,19.6,43,65,970,2.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-18,20.4,30,66,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-19,22.8,27,63,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-20,23.5,27,71,965,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-21,21.5,37,75,964,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-22,20.1,53,82,969,21.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-23,21.6,53,74,969,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-24,21.1,77,79,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-25,19.5,93,87,970,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-26,19.2,97,88,967,3.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-27,18.8,73,88,964,30.9,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-28,17,100,95,964,26,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-29,16.2,70,90,970,2.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-30,17.5,50,77,972,0.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-07-31,17.9,53,77,972,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-01,18.5,37,78,969,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-02,16.5,90,93,967,0.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-03,16.5,73,84,972,14.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-04,18.1,47,79,975,1.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-05,20,37,74,975,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-06,17.9,93,89,978,1.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-07,17.8,13,78,977,1.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-08,21.2,3,72,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-09,22.8,3,67,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-10,24.1,7,72,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-11,22.2,7,71,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-12,21.8,7,69,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-13,23,7,72,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-14,23,13,68,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-15,23.6,10,60,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-16,22.5,37,65,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-17,20.6,67,75,970,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-18,20.5,50,67,973,1.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-19,19.7,10,70,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-20,18.3,73,87,966,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-21,18.8,70,92,962,4.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-22,18.6,77,84,968,9.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-23,17.2,83,87,971,19.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-24,14.4,33,82,975,2.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-25,15.8,30,76,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-26,18,10,78,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-27,20.8,60,75,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-28,22.7,83,69,967,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-29,17.8,97,95,964,5.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-30,17.2,63,84,964,23.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-08-31,17.3,40,74,969,1.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-01,17.8,47,78,968,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-02,17.3,93,91,968,1.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-03,16.9,57,85,972,3.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-04,18.2,43,82,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-05,19.9,37,77,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-06,16.6,37,79,978,15.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-07,15.4,90,83,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-08,16.8,80,82,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-09,18.9,93,83,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-10,17.1,93,97,965,2.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-11,16.2,70,94,969,50.9,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-12,17.5,60,85,974,2.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-13,18.2,73,87,975,5.8,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-14,17.8,60,81,972,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-15,18.7,50,79,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-16,14.8,90,93,975,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-17,15.6,57,80,978,36.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-18,15.9,3,82,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-19,17.3,20,82,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-20,17.4,20,81,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-21,17.5,23,77,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-22,18,63,80,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-23,15.6,97,95,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-24,13.9,100,94,971,63.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-25,14.5,83,81,973,2.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-26,14.4,97,86,976,32.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-27,13.7,90,86,976,2.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-28,13.1,87,82,974,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-29,12.2,80,85,975,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-09-30,11.1,97,79,977,1.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-01,9.7,77,71,978,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-02,7.4,53,74,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-03,4.6,3,76,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-04,7.3,67,77,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-05,4.6,77,93,970,25.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-06,6.4,90,88,975,15.5,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-07,10.2,53,80,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-08,9.1,70,85,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-09,12.1,93,89,977,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-10,12.1,63,87,982,8.4,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-11,12.6,83,86,984,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-12,10.4,67,84,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-13,12.4,73,82,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-14,10,53,84,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-15,9,60,85,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-16,7.8,67,84,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-17,7.3,10,83,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-18,7.9,57,79,978,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-19,6.9,77,80,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-20,8.8,90,88,968,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-21,12.2,100,95,963,0.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-22,12.5,87,86,962,8.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-23,10.9,93,90,954,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-24,7.4,40,88,962,35.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-25,10.3,47,84,963,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-26,8.7,90,84,961,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-27,6.1,60,84,963,6.7,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-28,5.9,30,81,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-29,10,90,87,971,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-30,13.6,100,93,970,2.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-10-31,13.3,93,96,974,5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-01,12.7,73,92,974,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-02,13.7,90,92,969,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-03,7.9,37,82,976,13.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-04,4.3,0,81,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-05,4.4,20,83,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-06,3.7,13,85,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-07,7.3,67,84,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-08,7.3,93,85,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-09,4,17,83,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-10,3.2,7,84,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-11,2.3,43,88,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-12,3.5,43,88,976,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-13,5.4,23,85,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-14,10.4,73,79,974,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-15,12.3,97,79,970,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-16,11.8,80,93,966,0.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-17,9.8,100,96,960,12.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-18,2.1,87,91,973,42.5,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-19,0.2,93,90,968,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-20,3.2,97,93,963,6.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-21,0.8,97,94,967,6.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-22,0.1,100,88,973,1.8,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-23,-2.2,17,82,972,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-24,3.7,100,92,961,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-25,5.5,100,97,954,33.7,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-26,3.8,77,90,963,13.3,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-27,-0.4,10,86,975,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-28,-2.1,10,83,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-29,-1.9,13,83,971,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-11-30,-1,40,81,970,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-01,1.8,73,85,974,0,da,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-02,2.8,67,89,972,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-03,3.3,97,93,971,2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-04,3,100,95,965,0,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-05,3.6,100,95,965,7.2,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-06,4.2,73,93,969,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-07,4.2,97,95,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-08,3.1,53,94,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-09,0.7,70,98,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-10,1.8,10,89,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-11,-0.4,83,97,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-12,-0.5,87,97,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-13,-1.4,100,98,982,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-14,-2.2,100,97,983,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-15,-2.4,100,96,980,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-16,-0.5,83,97,977,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-17,2.7,100,98,978,0.6,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-18,4,60,96,982,2.3,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-19,3.4,10,87,979,0.1,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-20,1.6,100,98,975,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-21,4.2,87,92,973,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-22,2.4,100,91,972,0.2,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-23,2.6,100,94,970,1.1,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-24,1.3,97,95,972,1.4,da,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-25,1.3,100,91,982,0.6,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-26,0.7,77,90,984,0,ne,da
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-27,-1.9,100,97,981,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-28,-0.6,100,96,979,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-29,-1.8,43,90,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-30,-2.2,50,84,972,0,ne,ne
+_3049,Letališče Jožeta Pučnika Ljubljana,2025-12-31,-6,3,85,973,0.6,ne,da

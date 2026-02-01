@@ -1,0 +1,731 @@
+station id, station name, valid,povp. dnevna T [°C],oblačnost [%],povp. rel. vla. [%],povp. tlak [hPa],količina padavin [mm],dež,padavine
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/01/2017,-5.5,0,73,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/01/2017,-0.5,40,58,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/01/2017,-2.9,43,74,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/01/2017,-2.9,70,77,964,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/01/2017,-1.8,20,44,970,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/01/2017,-4.1,10,22,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/01/2017,-8.7,33,53,983,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/01/2017,-9.7,80,79,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/01/2017,-7,70,82,976,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/01/2017,-7.1,97,71,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/01/2017,-10.2,30,70,973,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/01/2017,-1.8,93,74,970,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/01/2017,0.8,100,95,954,7.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/01/2017,-1.7,63,94,963,22.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/01/2017,-3.9,83,93,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/01/2017,-3.6,87,85,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/01/2017,-1.6,90,64,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/01/2017,-1.6,93,69,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/01/2017,-3,43,69,988,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/01/2017,-6.4,3,77,989,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/01/2017,-7.3,0,81,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/01/2017,-8.2,80,92,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/01/2017,-7.2,70,88,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/01/2017,-6.4,100,85,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/01/2017,-4,100,73,983,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/01/2017,-2.5,93,68,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/01/2017,-4.7,67,70,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/01/2017,-4.6,0,76,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/01/2017,-5.7,100,94,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/01/2017,-5.7,100,94,977,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/01/2017,-0.4,100,96,974,0.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/02/2017,1.8,100,97,974,7.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/02/2017,3.9,97,95,974,2.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/02/2017,4.3,93,98,967,1.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/02/2017,4.1,93,95,962,4.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/02/2017,3,97,96,962,14.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/02/2017,3.2,100,95,962,19.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/02/2017,1.5,100,95,970,4.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/02/2017,0.8,100,84,975,1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/02/2017,-0.5,100,81,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/02/2017,-0.2,100,87,980,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/02/2017,0.1,100,91,980,1.2,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/02/2017,0.9,100,94,984,0.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/02/2017,0.4,100,94,987,0.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/02/2017,-0.7,37,88,989,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/02/2017,-1.4,37,92,989,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/02/2017,1.2,0,77,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/02/2017,4.4,43,77,977,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/02/2017,3.9,67,82,979,2,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/02/2017,1.6,50,79,978,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/02/2017,1.4,53,79,976,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/02/2017,3.3,83,83,971,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/02/2017,5.5,90,79,971,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/02/2017,8.1,97,76,968,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/02/2017,3.8,100,92,964,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/02/2017,0.7,30,84,978,31.8,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/02/2017,1.1,37,76,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/02/2017,5.7,73,63,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/02/2017,8.7,100,71,960,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/03/2017,2.8,53,84,964,18.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/03/2017,3.6,70,80,970,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/03/2017,7.1,87,78,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/03/2017,9.4,90,78,964,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/03/2017,6.2,87,86,964,20.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/03/2017,5.7,80,84,959,4.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/03/2017,8.1,87,54,963,0.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/03/2017,5.1,33,62,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/03/2017,7,80,72,973,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/03/2017,8.1,37,50,972,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/03/2017,4.9,10,48,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/03/2017,4.7,40,60,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/03/2017,2.6,3,70,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/03/2017,8.8,70,55,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/03/2017,5.6,63,71,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/03/2017,6.3,30,74,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/03/2017,8.4,10,67,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/03/2017,8.2,90,74,964,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/03/2017,8.2,90,83,966,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/03/2017,11.1,37,74,967,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/03/2017,12.1,60,70,966,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/03/2017,10.2,97,87,968,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/03/2017,10.5,63,78,972,0.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/03/2017,10.2,53,73,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/03/2017,8.9,43,72,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/03/2017,2.7,53,77,976,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/03/2017,4.2,3,62,980,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/03/2017,6.9,0,63,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/03/2017,10.7,20,59,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/03/2017,12.6,23,58,981,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/03/2017,11.4,7,63,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/04/2017,10.9,20,62,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/04/2017,11.1,67,61,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/04/2017,12.7,27,53,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/04/2017,10.3,73,76,972,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/04/2017,11.4,83,80,972,7.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/04/2017,10.3,33,71,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/04/2017,9.7,57,68,973,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/04/2017,14,33,59,977,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/04/2017,14.3,47,60,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/04/2017,14.5,27,66,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/04/2017,10.4,83,83,974,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/04/2017,9.7,43,74,974,2.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/04/2017,12.8,87,75,966,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/04/2017,13.8,70,70,969,1.8,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/04/2017,10.4,93,85,970,6.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/04/2017,9.2,90,76,969,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/04/2017,7.5,67,75,970,16.6,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/04/2017,4,97,90,968,2.5,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/04/2017,6.1,77,33,971,1.2,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/04/2017,6.5,37,27,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/04/2017,6.1,17,49,981,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/04/2017,9.7,47,54,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/04/2017,6.6,93,84,975,1.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/04/2017,9.7,93,78,974,1.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/04/2017,12.4,93,74,968,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/04/2017,11.8,97,83,965,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/04/2017,12.4,100,91,963,32.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/04/2017,10.1,70,71,962,85.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/04/2017,8.1,40,59,972,15.9,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/04/2017,9.5,13,61,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/05/2017,12.3,80,63,968,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/05/2017,11.5,30,68,972,1.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/05/2017,11.1,60,63,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/05/2017,11,73,75,970,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/05/2017,10.1,63,81,971,0.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/05/2017,12,37,74,969,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/05/2017,13,73,81,964,8.5,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/05/2017,13.6,70,77,965,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/05/2017,9.9,93,86,967,2.7,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/05/2017,9.7,83,72,968,7.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/05/2017,13.6,87,79,965,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/05/2017,15.8,80,76,962,1.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/05/2017,15,80,78,968,3.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/05/2017,16,67,79,976,1.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/05/2017,14.7,83,87,982,1.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/05/2017,17.2,23,67,982,2.6,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/05/2017,17.7,67,62,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/05/2017,18.1,10,58,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/05/2017,18,27,56,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/05/2017,13.4,70,84,971,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/05/2017,16.2,67,60,975,7.6,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/05/2017,16.7,47,69,973,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/05/2017,17.4,43,68,972,1.7,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/05/2017,17.9,93,76,972,0.6,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/05/2017,15.4,63,63,974,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/05/2017,16.3,10,61,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/05/2017,18.8,27,59,976,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/05/2017,19.2,37,60,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/05/2017,20.7,17,64,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/05/2017,21.7,27,65,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/05/2017,22,50,65,974,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/06/2017,20.3,37,75,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/06/2017,20,60,66,973,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/06/2017,18.8,50,82,971,0.6,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/06/2017,19.7,53,64,968,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/06/2017,18.4,90,76,970,0.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/06/2017,16,87,89,965,0.9,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/06/2017,11.8,100,88,974,43.7,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/06/2017,14.6,30,67,976,3.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/06/2017,18.1,30,61,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/06/2017,19.7,60,63,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/06/2017,19.9,17,63,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/06/2017,22.6,30,63,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/06/2017,23.6,37,64,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/06/2017,18.4,67,72,973,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/06/2017,21.1,37,68,973,0.5,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/06/2017,19.2,70,82,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/06/2017,18,60,68,974,0.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/06/2017,18.7,13,58,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/06/2017,20.4,10,58,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/06/2017,24,20,55,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/06/2017,22.3,53,64,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/06/2017,25,10,66,972,0.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/06/2017,24.5,60,67,971,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/06/2017,24.9,70,70,971,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/06/2017,18.9,93,92,969,4.7,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/06/2017,21.6,20,70,970,23.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/06/2017,18.7,63,84,967,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/06/2017,17,87,92,960,1.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/06/2017,17.6,60,75,959,70.5,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/06/2017,17.8,67,69,966,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/07/2017,17.8,10,72,968,12.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/07/2017,17.5,47,71,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/07/2017,19.6,77,70,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/07/2017,20.4,30,68,976,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/07/2017,22.7,37,67,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/07/2017,23.6,7,59,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/07/2017,22.9,60,65,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/07/2017,23.5,53,69,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/07/2017,25,13,59,970,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/07/2017,24.5,23,56,968,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/07/2017,21.5,50,69,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/07/2017,22.3,53,70,969,12.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/07/2017,20.2,83,83,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/07/2017,17.3,77,75,972,18.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/07/2017,19.9,30,51,973,1.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/07/2017,16.9,30,59,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/07/2017,19.2,10,61,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/07/2017,21.1,20,61,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/07/2017,22.5,20,59,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/07/2017,23,33,64,968,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/07/2017,23.7,47,65,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/07/2017,23.6,30,61,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/07/2017,24.7,37,62,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/07/2017,17.4,87,88,962,2.5,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/07/2017,16.2,77,75,962,29.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/07/2017,15.4,60,79,962,9.5,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/07/2017,18.7,70,72,966,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/07/2017,20.7,40,69,969,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/07/2017,22.1,33,70,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/07/2017,22.3,40,71,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/07/2017,24.5,7,67,974,0.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/08/2017,25.5,3,64,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/08/2017,24.1,40,63,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/08/2017,25.5,27,68,972,17.5,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/08/2017,26.7,7,64,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/08/2017,26.2,13,66,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/08/2017,21.3,90,76,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/08/2017,20.7,67,68,975,20.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/08/2017,21.9,10,70,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/08/2017,24.8,33,73,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/08/2017,21.5,80,81,970,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/08/2017,18.8,57,75,968,11.7,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/08/2017,16.7,63,77,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/08/2017,19.7,33,70,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/08/2017,21.3,30,62,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/08/2017,21,10,66,976,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/08/2017,21,47,72,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/08/2017,22.2,33,71,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/08/2017,22.7,43,69,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/08/2017,19.6,93,79,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/08/2017,15.8,50,75,975,17.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/08/2017,16.1,27,63,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/08/2017,15,13,70,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/08/2017,17.4,33,69,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/08/2017,20.2,10,73,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/08/2017,21.4,20,71,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/08/2017,22,20,75,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/08/2017,24.7,40,57,971,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/08/2017,17.5,67,76,973,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/08/2017,17,30,81,974,16.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/08/2017,18.2,3,78,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/08/2017,22.1,13,66,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/09/2017,16.9,83,90,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/09/2017,13.6,93,87,967,30.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/09/2017,12.7,70,74,968,15.2,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/09/2017,12.8,37,78,973,0.1,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/09/2017,14.5,20,75,975,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/09/2017,16.6,77,81,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/09/2017,13.4,97,95,972,10.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/09/2017,13.8,97,87,970,9.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/09/2017,15.2,93,93,962,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/09/2017,15.6,100,97,963,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/09/2017,16.2,100,96,959,25.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/09/2017,10.4,100,94,966,18.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/09/2017,12.1,63,81,973,30.5,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/09/2017,15.2,87,88,967,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/09/2017,10.1,100,94,972,34.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/09/2017,11.7,100,97,967,26.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/09/2017,12.1,93,89,967,8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/09/2017,11.5,90,89,971,13,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/09/2017,7.8,100,93,967,23.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/09/2017,9.1,73,90,971,9.8,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/09/2017,9.5,30,79,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/09/2017,10.8,33,82,976,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/09/2017,13.3,43,82,975,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/09/2017,12.2,97,97,975,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/09/2017,11.5,93,95,976,7,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/09/2017,11.8,100,94,978,1.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/09/2017,13.3,93,94,980,1.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/09/2017,11.1,40,82,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/09/2017,11.1,77,81,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/09/2017,11.5,63,75,977,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/10/2017,8.7,50,79,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/10/2017,8.3,7,81,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/10/2017,10.3,90,94,975,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/10/2017,11.5,83,89,979,1.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/10/2017,14.5,67,80,970,0.9,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/10/2017,8.6,67,84,968,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/10/2017,7,40,82,974,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/10/2017,9.2,47,84,970,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/10/2017,9.9,53,82,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/10/2017,11.2,63,83,975,0.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/10/2017,9.7,43,86,977,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/10/2017,10.8,7,82,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/10/2017,10.7,43,85,981,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/10/2017,10.4,17,87,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/10/2017,11,33,88,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/10/2017,10.7,13,85,982,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/10/2017,11.4,37,83,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/10/2017,10.2,,82,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/10/2017,8.9,7,80,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/10/2017,8.1,10,84,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/10/2017,8.9,67,83,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/10/2017,8.1,97,92,969,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/10/2017,9,83,73,968,33.8,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/10/2017,10.9,7,48,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/10/2017,6,40,84,981,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/10/2017,8,53,83,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/10/2017,11.4,60,66,972,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/10/2017,5,57,80,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/10/2017,9.6,70,62,959,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/10/2017,3.3,10,67,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/10/2017,1.7,17,74,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/11/2017,3.8,50,80,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/11/2017,5.8,87,83,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/11/2017,9.6,70,80,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/11/2017,9.6,90,88,973,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/11/2017,11,83,84,967,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/11/2017,6.2,100,96,969,15.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/11/2017,5.7,100,96,971,26.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/11/2017,6.7,100,98,972,18.9,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/11/2017,7.2,100,96,977,0.8,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/11/2017,6,87,91,974,0.7,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/11/2017,3.5,77,99,968,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/11/2017,8,93,90,960,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/11/2017,1.9,100,96,960,36.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/11/2017,0.8,40,83,976,2.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/11/2017,2,93,84,980,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/11/2017,4.2,97,88,978,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/11/2017,5,100,87,976,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/11/2017,2.1,80,90,974,0,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/11/2017,-0.9,47,95,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/11/2017,-0.8,47,93,974,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/11/2017,2.9,63,84,972,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/11/2017,4.5,67,81,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/11/2017,4.4,57,84,973,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/11/2017,4,57,86,975,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/11/2017,8.8,100,92,967,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/11/2017,0.5,80,98,973,71.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/11/2017,-2.3,7,86,978,0.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/11/2017,-1.4,80,90,969,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/11/2017,0.2,100,99,961,4.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/11/2017,0.1,100,99,958,25.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,01/12/2017,-0.1,100,98,968,6.3,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,02/12/2017,-1.6,83,93,974,1.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,03/12/2017,-5.4,57,94,976,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,04/12/2017,-8.4,50,91,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,05/12/2017,-4.7,20,91,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,06/12/2017,-3.4,30,91,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,07/12/2017,-1.2,40,93,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,08/12/2017,2.4,100,99,967,0.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,09/12/2017,-2.9,67,97,966,31.1,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,10/12/2017,-1.7,97,95,964,0.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,11/12/2017,8.5,100,90,955,27,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,12/12/2017,7.4,100,93,964,14.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,13/12/2017,0.6,100,97,972,12.6,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,14/12/2017,4.1,100,95,960,5.5,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,15/12/2017,4.8,100,97,954,2.2,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,16/12/2017,0.2,100,94,963,21.4,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,17/12/2017,-2.1,100,99,974,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,18/12/2017,-3.5,100,96,979,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,19/12/2017,-5,97,96,986,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,20/12/2017,-3.3,53,90,986,0,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,21/12/2017,-2.9,73,93,986,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,22/12/2017,-3,57,97,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,23/12/2017,-2.9,100,98,984,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,24/12/2017,-2.3,20,94,980,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,25/12/2017,-1.2,13,93,978,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,26/12/2017,2.9,100,98,968,0,da,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,27/12/2017,5.9,100,94,951,2.3,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,28/12/2017,2.1,100,93,948,59.4,da,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,29/12/2017,-1.2,80,98,965,0.8,ne,da
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,30/12/2017,-2.3,67,97,969,0,ne,ne
+,,,,,,,,,
+_1898,Letališče Jožeta Pučnika Ljubljana,31/12/2017,2,50,86,972,0,ne,ne
