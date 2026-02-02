@@ -1,6 +1,4 @@
-import numpy as np
 import pandas as pd
-import matplotlib as matplt
 from pathlib import Path
 
 def joinCSV(dataPath='data'):
@@ -12,7 +10,7 @@ def joinCSV(dataPath='data'):
         dfs.append(df)
 
     df = pd.concat(dfs, axis=0, ignore_index=True)
-    df.to_csv('data.csv', index=False)
+    df.to_csv('data/data.csv', index=False)
 
 joinCSV()
     
